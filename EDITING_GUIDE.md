@@ -482,7 +482,7 @@ Put the two public URLs in `docs/deployment.json`:
 ```json
 {
   "github_url": "https://github.com/haroon427666/Plant-Leaf-Disease-Classification",
-  "streamlit_url": "https://<your-app-name>.streamlit.app"
+  "streamlit_url": "https://plant-leaf-disease-classification.streamlit.app/"
 }
 ```
 
@@ -520,9 +520,9 @@ git push -u origin main
 4. Python 3.11 or 3.12; `requirements.txt` is detected automatically.
 5. Deploy, copy the app URL, and write both URLs into `docs/deployment.json`.
 
-The repository is published at <https://github.com/haroon427666/Plant-Leaf-Disease-Classification>,
-so the README, report and app already show the GitHub link. The live Streamlit link stays a
-placeholder until you deploy on Streamlit Community Cloud and write its URL in `docs/deployment.json`.
+The repository is published at <https://github.com/haroon427666/Plant-Leaf-Disease-Classification>.
+The app is live at <https://plant-leaf-disease-classification.streamlit.app/>.
+Both links are already in `docs/deployment.json`, so the README, report and app show them.
 
 ---
 

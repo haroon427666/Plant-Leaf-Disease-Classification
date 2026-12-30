@@ -12,7 +12,7 @@ and deployed as an interactive **Streamlit** web application.
 
 | Deliverable | Link |
 |---|---|
-| 🚀 **Live Streamlit application** | `<!-- LIVE_APP_URL -->` *(added after Streamlit Community Cloud deployment)* |
+| 🚀 **Live Streamlit application** | [Live Streamlit application](https://plant-leaf-disease-classification.streamlit.app/) |
 | 💻 **GitHub repository** | [GitHub repository](https://github.com/haroon427666/Plant-Leaf-Disease-Classification) |
 | 📄 **Project report (PDF)** | [`Project_Report.pdf`](Project_Report.pdf) |
 | 📓 **Training notebook** | [`notebooks/model_training.ipynb`](notebooks/model_training.ipynb) |

@@ -216,3 +216,10 @@ Stage 4: Conv3×3(256)–BN–ReLU ×2 → MaxPool 2×2 → Dropout 0.20  → 8�
 ---
 
 **GitHub repository:** https://github.com/haroon427666/Plant-Leaf-Disease-Classification
+
+
+---
+
+**GitHub repository:** https://github.com/haroon427666/Plant-Leaf-Disease-Classification
+
+**Live Streamlit app:** https://plant-leaf-disease-classification.streamlit.app/
