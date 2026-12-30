@@ -295,6 +295,12 @@ code.inline { background:#edf4eb; color:#1b5e20; padding: 1pt 4pt; border-radius
 # Front matter
 # ---------------------------------------------------------------------------
 def title_page(D: dict) -> str:
+    st_url = (D.get("links", {}).get("streamlit_url") or "").strip()
+    st_line = (
+        f'<p style="margin: 9pt 0 0 0; font-size: 9.8pt; color:#e7f7e0; text-align:left;">'
+        f'<b>Live Streamlit app:</b> <a href="{esc(st_url)}" style="color:#c4efb0; text-decoration:underline;">{esc(st_url)}</a></p>'
+        if st_url else ""
+    )
     return f"""
 <section class="title-page">
   <div class="tp-top">
@@ -311,6 +317,7 @@ def title_page(D: dict) -> str:
       A TensorFlow / Keras custom CNN that identifies 38 crop–disease classes from leaf images,
       compares two network configurations, and is deployed as an interactive Streamlit application.
     </p>
+    {st_line}
   </div>
   <div class="tp-meta">
     <div class="col">
