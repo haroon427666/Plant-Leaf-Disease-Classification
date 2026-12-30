@@ -1,0 +1,382 @@
+[
+  {
+    "file": "sample_01.jpg",
+    "class_name": "Apple___Apple_scab",
+    "pretty_name": "Apple - Apple scab",
+    "crop": "Apple",
+    "condition": "Apple scab",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Apple___Apple_scab/ac8466c6-8a4f-4757-bb4d-d63f4b6a6928___FREC_Scab 3436.JPG"
+  },
+  {
+    "file": "sample_02.jpg",
+    "class_name": "Apple___Black_rot",
+    "pretty_name": "Apple - Black rot",
+    "crop": "Apple",
+    "condition": "Black rot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Apple___Black_rot/32ef0219-fbb0-417c-abad-56021a2c1619___JR_FrgE.S 2893.JPG"
+  },
+  {
+    "file": "sample_03.jpg",
+    "class_name": "Apple___Cedar_apple_rust",
+    "pretty_name": "Apple - Cedar apple rust",
+    "crop": "Apple",
+    "condition": "Cedar apple rust",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Apple___Cedar_apple_rust/928e5ee5-6568-4e73-afbf-8251794d33a8___FREC_C.Rust 3747.JPG"
+  },
+  {
+    "file": "sample_04.jpg",
+    "class_name": "Apple___healthy",
+    "pretty_name": "Apple - Healthy",
+    "crop": "Apple",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Apple___healthy/013b7c70-5e3b-42b7-86af-167815a5b04f___RS_HL 7480.JPG"
+  },
+  {
+    "file": "sample_05.jpg",
+    "class_name": "Blueberry___healthy",
+    "pretty_name": "Blueberry - Healthy",
+    "crop": "Blueberry",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Blueberry___healthy/3c3b0c99-d0ce-404e-8b5e-ce9bfd1cbe4f___RS_HL 2547.JPG"
+  },
+  {
+    "file": "sample_06.jpg",
+    "class_name": "Cherry_(including_sour)___Powdery_mildew",
+    "pretty_name": "Cherry - Powdery mildew",
+    "crop": "Cherry",
+    "condition": "Powdery mildew",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Cherry_(including_sour)___Powdery_mildew/05a5fedb-ff42-438a-aa3a-ff41ae4d903a___FREC_Pwd.M 4603.JPG"
+  },
+  {
+    "file": "sample_07.jpg",
+    "class_name": "Cherry_(including_sour)___healthy",
+    "pretty_name": "Cherry - Healthy",
+    "crop": "Cherry",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Cherry_(including_sour)___healthy/d0ca6667-2c20-4601-84ae-662d0519f79a___JR_HL 4167.JPG"
+  },
+  {
+    "file": "sample_08.jpg",
+    "class_name": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "pretty_name": "Corn (maize) - Cercospora / gray leaf spot",
+    "crop": "Corn (maize)",
+    "condition": "Cercospora / gray leaf spot",
+    "healthy": false,
+    "test_confidence": 0.9998,
+    "source_test_image": "raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/81c07a92-6542-413a-9395-eb6904635197___RS_GLSp 9290.JPG"
+  },
+  {
+    "file": "sample_09.jpg",
+    "class_name": "Corn_(maize)___Common_rust_",
+    "pretty_name": "Corn (maize) - Common rust",
+    "crop": "Corn (maize)",
+    "condition": "Common rust",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Corn_(maize)___Common_rust_/RS_Rust 2741.JPG"
+  },
+  {
+    "file": "sample_10.jpg",
+    "class_name": "Corn_(maize)___Northern_Leaf_Blight",
+    "pretty_name": "Corn (maize) - Northern leaf blight",
+    "crop": "Corn (maize)",
+    "condition": "Northern leaf blight",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Corn_(maize)___Northern_Leaf_Blight/4750f625-023b-46c8-8236-9a3c6bb93c73___RS_NLB 3471.JPG"
+  },
+  {
+    "file": "sample_11.jpg",
+    "class_name": "Corn_(maize)___healthy",
+    "pretty_name": "Corn (maize) - Healthy",
+    "crop": "Corn (maize)",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Corn_(maize)___healthy/338fab57-bf99-437b-8c86-6856d2e7bcb5___R.S_HL 8059 copy.jpg"
+  },
+  {
+    "file": "sample_12.jpg",
+    "class_name": "Grape___Black_rot",
+    "pretty_name": "Grape - Black rot",
+    "crop": "Grape",
+    "condition": "Black rot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Grape___Black_rot/1e24a20d-3dbf-42fe-b3ee-0a1281a92159___FAM_B.Rot 0636.JPG"
+  },
+  {
+    "file": "sample_13.jpg",
+    "class_name": "Grape___Esca_(Black_Measles)",
+    "pretty_name": "Grape - Esca (black measles)",
+    "crop": "Grape",
+    "condition": "Esca (black measles)",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Grape___Esca_(Black_Measles)/0dc0626e-76d1-4ea6-b226-a93a6e9d8fe0___FAM_B.Msls 4017.JPG"
+  },
+  {
+    "file": "sample_14.jpg",
+    "class_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "pretty_name": "Grape - Leaf blight (Isariopsis leaf spot)",
+    "crop": "Grape",
+    "condition": "Leaf blight (Isariopsis leaf spot)",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/93467d1b-4121-4b65-804f-299fbe993eac___FAM_L.Blight 4708.JPG"
+  },
+  {
+    "file": "sample_15.jpg",
+    "class_name": "Grape___healthy",
+    "pretty_name": "Grape - Healthy",
+    "crop": "Grape",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Grape___healthy/12ad3257-385c-43f3-bed7-629d15c7d581___Mt.N.V_HL 6104.JPG"
+  },
+  {
+    "file": "sample_16.jpg",
+    "class_name": "Orange___Haunglongbing_(Citrus_greening)",
+    "pretty_name": "Orange - Huanglongbing (citrus greening)",
+    "crop": "Orange",
+    "condition": "Huanglongbing (citrus greening)",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Orange___Haunglongbing_(Citrus_greening)/688dcf15-881e-49a9-9b2a-5fe012a288ce___UF.Citrus_HLB_Lab 1670.JPG"
+  },
+  {
+    "file": "sample_17.jpg",
+    "class_name": "Peach___Bacterial_spot",
+    "pretty_name": "Peach - Bacterial spot",
+    "crop": "Peach",
+    "condition": "Bacterial spot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Peach___Bacterial_spot/ed3a081e-a497-43d7-8b6f-b1a808be5f09___Rutg._Bact.S 1378.JPG"
+  },
+  {
+    "file": "sample_18.jpg",
+    "class_name": "Peach___healthy",
+    "pretty_name": "Peach - Healthy",
+    "crop": "Peach",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 0.9996,
+    "source_test_image": "raw/color/Peach___healthy/6544ed11-a701-4a1a-8b7c-9cfbdfd8154c___Rutg._HL 3607.JPG"
+  },
+  {
+    "file": "sample_19.jpg",
+    "class_name": "Pepper,_bell___Bacterial_spot",
+    "pretty_name": "Bell pepper - Bacterial spot",
+    "crop": "Bell pepper",
+    "condition": "Bacterial spot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Pepper,_bell___Bacterial_spot/4aa16bda-c8f4-40b1-9f68-16bc936e6e9e___JR_B.Spot 3157.JPG"
+  },
+  {
+    "file": "sample_20.jpg",
+    "class_name": "Pepper,_bell___healthy",
+    "pretty_name": "Bell pepper - Healthy",
+    "crop": "Bell pepper",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Pepper,_bell___healthy/d4b0bcdd-7d56-4a4c-99f1-a4383bdda089___JR_HL 7557.JPG"
+  },
+  {
+    "file": "sample_21.jpg",
+    "class_name": "Potato___Early_blight",
+    "pretty_name": "Potato - Early blight",
+    "crop": "Potato",
+    "condition": "Early blight",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Potato___Early_blight/71ab124e-93ba-4d4e-ae53-68ac12fcb858___RS_Early.B 8129.JPG"
+  },
+  {
+    "file": "sample_22.jpg",
+    "class_name": "Potato___Late_blight",
+    "pretty_name": "Potato - Late blight",
+    "crop": "Potato",
+    "condition": "Late blight",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Potato___Late_blight/94ebce3c-2945-44a4-aa81-1abe8e4beea2___RS_LB 3953.JPG"
+  },
+  {
+    "file": "sample_23.jpg",
+    "class_name": "Potato___healthy",
+    "pretty_name": "Potato - Healthy",
+    "crop": "Potato",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 0.995,
+    "source_test_image": "raw/color/Potato___healthy/3c0d6888-c7e1-4cf8-9c25-9a0b8c62ba72___RS_HL 1780.JPG"
+  },
+  {
+    "file": "sample_24.jpg",
+    "class_name": "Raspberry___healthy",
+    "pretty_name": "Raspberry - Healthy",
+    "crop": "Raspberry",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Raspberry___healthy/4dda7e89-6d44-4c5d-bec2-ba5f3b6818c1___Mary_HL 9181.JPG"
+  },
+  {
+    "file": "sample_25.jpg",
+    "class_name": "Soybean___healthy",
+    "pretty_name": "Soybean - Healthy",
+    "crop": "Soybean",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Soybean___healthy/1a8ac70a-9677-40cb-a59c-cebfa116bb9a___RS_HL 6725.JPG"
+  },
+  {
+    "file": "sample_26.jpg",
+    "class_name": "Squash___Powdery_mildew",
+    "pretty_name": "Squash - Powdery mildew",
+    "crop": "Squash",
+    "condition": "Powdery mildew",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Squash___Powdery_mildew/f1d067c1-b51d-4cde-a0b8-2828d2f08123___MD_Powd.M 0149.JPG"
+  },
+  {
+    "file": "sample_27.jpg",
+    "class_name": "Strawberry___Leaf_scorch",
+    "pretty_name": "Strawberry - Leaf scorch",
+    "crop": "Strawberry",
+    "condition": "Leaf scorch",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Strawberry___Leaf_scorch/07f5477c-23d6-4e61-aaa4-0dd0044361a4___RS_L.Scorch 0800.JPG"
+  },
+  {
+    "file": "sample_28.jpg",
+    "class_name": "Strawberry___healthy",
+    "pretty_name": "Strawberry - Healthy",
+    "crop": "Strawberry",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Strawberry___healthy/941b9454-80e0-44c5-b1ca-d0b16527d2b7___RS_HL 4811.JPG"
+  },
+  {
+    "file": "sample_29.jpg",
+    "class_name": "Tomato___Bacterial_spot",
+    "pretty_name": "Tomato - Bacterial spot",
+    "crop": "Tomato",
+    "condition": "Bacterial spot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Bacterial_spot/9fbe6dac-da52-419e-9a57-b56f94d5c910___GCREC_Bact.Sp 5837.JPG"
+  },
+  {
+    "file": "sample_30.jpg",
+    "class_name": "Tomato___Early_blight",
+    "pretty_name": "Tomato - Early blight",
+    "crop": "Tomato",
+    "condition": "Early blight",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Early_blight/6797ee0c-20a8-4a39-ab57-f65eb9c57885___RS_Erly.B 7647.JPG"
+  },
+  {
+    "file": "sample_31.jpg",
+    "class_name": "Tomato___Late_blight",
+    "pretty_name": "Tomato - Late blight",
+    "crop": "Tomato",
+    "condition": "Late blight",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Late_blight/449c9233-a3bb-4743-874b-f5d092d652b9___GHLB2 Leaf 8975.JPG"
+  },
+  {
+    "file": "sample_32.jpg",
+    "class_name": "Tomato___Leaf_Mold",
+    "pretty_name": "Tomato - Leaf mold",
+    "crop": "Tomato",
+    "condition": "Leaf mold",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Leaf_Mold/72195027-eef6-4b92-8a7e-9d60842f6e97___Crnl_L.Mold 9151.JPG"
+  },
+  {
+    "file": "sample_33.jpg",
+    "class_name": "Tomato___Septoria_leaf_spot",
+    "pretty_name": "Tomato - Septoria leaf spot",
+    "crop": "Tomato",
+    "condition": "Septoria leaf spot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Septoria_leaf_spot/2be16c12-1422-4ef0-a070-474085e4cef8___Matt.S_CG 6622.JPG"
+  },
+  {
+    "file": "sample_34.jpg",
+    "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "pretty_name": "Tomato - Spider mites (two-spotted)",
+    "crop": "Tomato",
+    "condition": "Spider mites (two-spotted)",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Spider_mites Two-spotted_spider_mite/9feda02e-8d35-4d26-9639-95d41df32d8a___Com.G_SpM_FL 1684.JPG"
+  },
+  {
+    "file": "sample_35.jpg",
+    "class_name": "Tomato___Target_Spot",
+    "pretty_name": "Tomato - Target spot",
+    "crop": "Tomato",
+    "condition": "Target spot",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Target_Spot/aaf9d00b-e54b-4a13-afcc-029f1d2d2683___Com.G_TgS_FL 8023.JPG"
+  },
+  {
+    "file": "sample_36.jpg",
+    "class_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "pretty_name": "Tomato - Yellow leaf curl virus",
+    "crop": "Tomato",
+    "condition": "Yellow leaf curl virus",
+    "healthy": false,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/7afa9b87-872b-4675-88d0-e36ad6cc017d___YLCV_GCREC 2864.JPG"
+  },
+  {
+    "file": "sample_37.jpg",
+    "class_name": "Tomato___Tomato_mosaic_virus",
+    "pretty_name": "Tomato - Tomato mosaic virus",
+    "crop": "Tomato",
+    "condition": "Tomato mosaic virus",
+    "healthy": false,
+    "test_confidence": 0.9997,
+    "source_test_image": "raw/color/Tomato___Tomato_mosaic_virus/71ed39c0-f601-4913-aaf0-7719b3cc75b2___PSU_CG 2152.JPG"
+  },
+  {
+    "file": "sample_38.jpg",
+    "class_name": "Tomato___healthy",
+    "pretty_name": "Tomato - Healthy",
+    "crop": "Tomato",
+    "condition": "Healthy",
+    "healthy": true,
+    "test_confidence": 1.0,
+    "source_test_image": "raw/color/Tomato___healthy/96bf0aea-6bf2-4ad8-8fa9-bbbc30be4967___RS_HL 0200.JPG"
+  }
+]

@@ -1,0 +1,111 @@
+==============================================================================
+PlantVillage Dataset - Project Data Sheet
+CSC-342(L) Artificial Neural Networks and Deep Learning - Final Project
+Project CNN-01: Plant Leaf Disease Classification
+Student: Haroon Ajmal Khan Afridi | Registration No. 15181
+==============================================================================
+
+1. SOURCE AND CITATION
+------------------------------------------------------------------------------
+Dataset name : PlantVillage (raw / color configuration)
+GitHub URL   : https://github.com/spMohanty/PlantVillage-Dataset
+HF mirror    : https://huggingface.co/datasets/mohanty/PlantVillage
+Paper        : Mohanty, S. P., Hughes, D. P., & Salathe, M. (2016). Using Deep
+               Learning for Image-Based Plant Disease Detection. Frontiers in
+               Plant Science, 7, 1419. https://doi.org/10.3389/fpls.2016.01419
+License      : CC BY-SA 3.0 (as declared on the official Hugging Face mirror).
+Leaf grouping: leaf_grouping/leaf-map.json from the official repository.
+Download     : python scripts/download_dataset.py
+
+2. CONTENT AND STRUCTURE
+------------------------------------------------------------------------------
+Images used          : 54,305 colour (RGB) leaf images
+Classes              : 38 (12 healthy + 26 disease)
+Crop species         : 14 (Apple, Blueberry, Cherry (including sour), Corn (maize), Grape, Orange, Peach, Pepper, bell, Potato, Raspberry, Soybean, Squash, Strawberry, Tomato)
+Image dimensions     : {(256, 256): 54305} (all files inspected with Pillow)
+Colour modes         : {'RGB': 54304, 'RGBA': 1}
+Unreadable images    : 0
+File layout          : raw/color/<Class_Name>/<uuid>___<leaf_id>.JPG
+Label structure      : <Crop>___<Condition>, e.g. Tomato___Early_blight
+Input to the model   : 128 x 128 x 3 RGB image (resized during loading)
+Target variable      : integer class label in [0, 37] (38-way classification)
+
+3. SPLIT PROTOCOL (LEAKAGE-FREE, GROUPED AND STRATIFIED)
+------------------------------------------------------------------------------
+Ratio                : 70% train / 15% validation / 15% test
+Grouping unit        : physical leaf (official Class:::leaf group where available;
+                       otherwise <class>:::unmapped::<source leaf id>)
+Random seed          : 42
+Assignment rule      : within each class, leaf groups are shuffled and greedily
+                       assigned (largest first) to the split with the greatest
+                       unmet image-count target, keeping class ratios near 70/15/15.
+Leakage checks       : train/val overlap = 0, train/test overlap = 0, val/test overlap = 0
+Duplicate image paths: 0
+Training set         : 37,956 images | 14,406 leaf groups
+Validation set       : 8,179 images | 3,083 leaf groups
+Test set             : 8,170 images | 3,081 leaf groups
+Actual ratios        : 69.89% / 15.06% / 15.04%
+
+4. PREPROCESSING SUMMARY
+------------------------------------------------------------------------------
+* Every image is decoded as RGB JPEG and resized to 128 x 128 (bilinear in tf.data).
+* Pixel values are rescaled from [0, 255] to [0, 1] by a Rescaling layer built into
+  the model, so training and deployment use identical preprocessing.
+* Config B adds on-the-fly augmentation during training only: random horizontal and
+  vertical flip, rotation +/- 28.8 degrees, translation +/- 8%, zoom +/- 10% and
+  contrast +/- 15%. Validation/test images are never augmented.
+
+5. PER-CLASS SUMMARY
+------------------------------------------------------------------------------
+ #  Class (PlantVillage folder name)                            Train   Val  Test  Total  Groups
+------------------------------------------------------------------------------------------------
+ 0  Apple___Apple_scab                                            440    95    95    630     108
+ 1  Apple___Black_rot                                             435    93    93    621     621
+ 2  Apple___Cedar_apple_rust                                      188    44    43    275      69
+ 3  Apple___healthy                                              1151   247   247   1645     257
+ 4  Blueberry___healthy                                          1047   228   227   1502     160
+ 5  Cherry_(including_sour)___Powdery_mildew                      735   159   158   1052      65
+ 6  Cherry_(including_sour)___healthy                             596   129   129    854     107
+ 7  Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot            359    77    77    513     446
+ 8  Corn_(maize)___Common_rust_                                   834   179   179   1192    1192
+ 9  Corn_(maize)___Northern_Leaf_Blight                           689   148   148    985     885
+10  Corn_(maize)___healthy                                        813   175   174   1162     589
+11  Grape___Black_rot                                             824   180   176   1180     295
+12  Grape___Esca_(Black_Measles)                                  967   208   208   1383     346
+13  Grape___Leaf_blight_(Isariopsis_Leaf_Spot)                    748   164   164   1076     269
+14  Grape___healthy                                               295    64    64    423     423
+15  Orange___Haunglongbing_(Citrus_greening)                     3853   826   828   5507     991
+16  Peach___Bacterial_spot                                       1607   345   345   2297     332
+17  Peach___healthy                                               251    54    55    360      57
+18  Pepper,_bell___Bacterial_spot                                 696   151   150    997     175
+19  Pepper,_bell___healthy                                       1034   222   222   1478     167
+20  Potato___Early_blight                                         696   152   152   1000     250
+21  Potato___Late_blight                                          696   152   152   1000     250
+22  Potato___healthy                                              104    24    24    152      38
+23  Raspberry___healthy                                           261    55    55    371      37
+24  Soybean___healthy                                            3562   764   764   5090     509
+25  Squash___Powdery_mildew                                      1284   276   275   1835    1821
+26  Strawberry___Leaf_scorch                                      775   167   167   1109     407
+27  Strawberry___healthy                                          318    70    68    456     115
+28  Tomato___Bacterial_spot                                      1487   320   320   2127     532
+29  Tomato___Early_blight                                         696   152   152   1000     251
+30  Tomato___Late_blight                                         1335   287   287   1909    1211
+31  Tomato___Leaf_Mold                                            664   144   144    952     238
+32  Tomato___Septoria_leaf_spot                                  1239   266   266   1771    1021
+33  Tomato___Spider_mites Two-spotted_spider_mite                1172   252   252   1676     419
+34  Tomato___Target_Spot                                          982   211   211   1404    1404
+35  Tomato___Tomato_Yellow_Leaf_Curl_Virus                       3749   804   804   5357    3304
+36  Tomato___Tomato_mosaic_virus                                  261    56    56    373     373
+37  Tomato___healthy                                             1113   239   239   1591     836
+
+6. NOTES AND LIMITATIONS
+------------------------------------------------------------------------------
+* The repository README mentions 54,306 images; the official colour split files
+  enumerate 54,305 images, which is the exact number used in this project.
+* PlantVillage images are photographed mostly on uniform backgrounds. Performance on
+  real field photos (cluttered backgrounds, shadows, multiple leaves) can be lower.
+* Leaf groups come from the official leaf-map where available. Legacy files absent
+  from the map are conservatively grouped by their source leaf identifier.
+* Class counts are imbalanced (e.g. Potato healthy is small while Tomato classes
+  are large), therefore macro-averaged precision, recall and F1 are reported next
+  to accuracy and weighted F1.

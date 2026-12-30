@@ -1,0 +1,204 @@
+true_class,true_label,predicted_class,predicted_label,count,percent_of_true_class
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize) - Cercospora / gray leaf spot,Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,28,36.36
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape - Leaf blight (Isariopsis leaf spot),Grape___Black_rot,Grape - Black rot,27,16.46
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,19,5.94
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Tomato___Target_Spot,Tomato - Target spot,17,6.75
+Grape___Esca_(Black_Measles),Grape - Esca (black measles),Grape___Black_rot,Grape - Black rot,15,7.21
+Tomato___Early_blight,Tomato - Early blight,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,14,9.21
+Tomato___Late_blight,Tomato - Late blight,Potato___Late_blight,Potato - Late blight,14,4.88
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,12,8.0
+Tomato___Early_blight,Tomato - Early blight,Tomato___Late_blight,Tomato - Late blight,12,7.89
+Tomato___Target_Spot,Tomato - Target spot,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),11,5.21
+Apple___healthy,Apple - Healthy,Soybean___healthy,Soybean - Healthy,10,4.05
+Tomato___Late_blight,Tomato - Late blight,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,10,3.48
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),10,1.24
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Grape___Black_rot,Grape - Black rot,9,2.81
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),9,2.81
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,9,2.81
+Tomato___Early_blight,Tomato - Early blight,Peach___Bacterial_spot,Peach - Bacterial spot,8,5.26
+Strawberry___Leaf_scorch,Strawberry - Leaf scorch,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,8,4.79
+Tomato___Early_blight,Tomato - Early blight,Tomato___Target_Spot,Tomato - Target spot,7,4.61
+Cherry_(including_sour)___Powdery_mildew,Cherry - Powdery mildew,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),7,4.43
+Apple___Apple_scab,Apple - Apple scab,Blueberry___healthy,Blueberry - Healthy,6,6.32
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Apple___Black_rot,Apple - Black rot,6,4.0
+Soybean___healthy,Soybean - Healthy,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,6,0.79
+Apple___Cedar_apple_rust,Apple - Cedar apple rust,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),5,11.63
+Raspberry___healthy,Raspberry - Healthy,Potato___healthy,Potato - Healthy,5,9.09
+Tomato___Early_blight,Tomato - Early blight,"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,5,3.29
+Tomato___Early_blight,Tomato - Early blight,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),5,3.29
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape - Leaf blight (Isariopsis leaf spot),Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,5,3.05
+Grape___Black_rot,Grape - Black rot,Grape___Esca_(Black_Measles),Grape - Esca (black measles),5,2.84
+"Pepper,_bell___healthy",Bell pepper - Healthy,Soybean___healthy,Soybean - Healthy,5,2.25
+Apple___healthy,Apple - Healthy,Peach___Bacterial_spot,Peach - Bacterial spot,5,2.02
+Grape___healthy,Grape - Healthy,Soybean___healthy,Soybean - Healthy,4,6.25
+Apple___Apple_scab,Apple - Apple scab,Apple___healthy,Apple - Healthy,4,4.21
+Tomato___Leaf_Mold,Tomato - Leaf mold,Peach___Bacterial_spot,Peach - Bacterial spot,4,2.78
+Potato___Early_blight,Potato - Early blight,Potato___Late_blight,Potato - Late blight,4,2.63
+Tomato___Early_blight,Tomato - Early blight,Potato___Late_blight,Potato - Late blight,4,2.63
+Cherry_(including_sour)___Powdery_mildew,Cherry - Powdery mildew,Apple___healthy,Apple - Healthy,4,2.53
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape - Leaf blight (Isariopsis leaf spot),Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),4,2.44
+Tomato___Target_Spot,Tomato - Target spot,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,4,1.9
+Apple___healthy,Apple - Healthy,Apple___Apple_scab,Apple - Apple scab,4,1.62
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,4,1.59
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Peach___Bacterial_spot,Peach - Bacterial spot,4,1.5
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Tomato___Leaf_Mold,Tomato - Leaf mold,4,1.5
+Squash___Powdery_mildew,Squash - Powdery mildew,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,4,1.45
+Tomato___Late_blight,Tomato - Late blight,Peach___Bacterial_spot,Peach - Bacterial spot,4,1.39
+Tomato___Late_blight,Tomato - Late blight,Tomato___Leaf_Mold,Tomato - Leaf mold,4,1.39
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Peach___Bacterial_spot,Peach - Bacterial spot,4,1.25
+Peach___Bacterial_spot,Peach - Bacterial spot,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),4,1.16
+Peach___Bacterial_spot,Peach - Bacterial spot,Potato___Late_blight,Potato - Late blight,4,1.16
+Soybean___healthy,Soybean - Healthy,Cherry_(including_sour)___healthy,Cherry - Healthy,4,0.52
+Potato___healthy,Potato - Healthy,Potato___Late_blight,Potato - Late blight,3,12.5
+Peach___healthy,Peach - Healthy,Peach___Bacterial_spot,Peach - Bacterial spot,3,5.45
+Apple___Apple_scab,Apple - Apple scab,Peach___Bacterial_spot,Peach - Bacterial spot,3,3.16
+Apple___Apple_scab,Apple - Apple scab,Tomato___Leaf_Mold,Tomato - Leaf mold,3,3.16
+Tomato___Leaf_Mold,Tomato - Leaf mold,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,3,2.08
+Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize) - Cercospora / gray leaf spot,3,2.03
+Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,3,2.03
+Tomato___Early_blight,Tomato - Early blight,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,3,1.97
+Tomato___healthy,Tomato - Healthy,Tomato___Target_Spot,Tomato - Target spot,3,1.26
+Apple___healthy,Apple - Healthy,Potato___Late_blight,Potato - Late blight,3,1.21
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Blueberry___healthy,Blueberry - Healthy,3,1.13
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Potato___healthy,Potato - Healthy,3,1.13
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Tomato___Tomato_mosaic_virus,Tomato - Tomato mosaic virus,3,1.13
+Tomato___Late_blight,Tomato - Late blight,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,3,1.05
+Tomato___Late_blight,Tomato - Late blight,Tomato___Early_blight,Tomato - Early blight,3,1.05
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Tomato___Early_blight,Tomato - Early blight,3,0.94
+Peach___Bacterial_spot,Peach - Bacterial spot,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,3,0.87
+Peach___Bacterial_spot,Peach - Bacterial spot,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,3,0.87
+Soybean___healthy,Soybean - Healthy,"Pepper,_bell___healthy",Bell pepper - Healthy,3,0.39
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),3,0.37
+Potato___healthy,Potato - Healthy,"Pepper,_bell___healthy",Bell pepper - Healthy,2,8.33
+Potato___healthy,Potato - Healthy,Soybean___healthy,Soybean - Healthy,2,8.33
+Apple___Cedar_apple_rust,Apple - Cedar apple rust,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,2,4.65
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize) - Cercospora / gray leaf spot,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,2,2.6
+Apple___Apple_scab,Apple - Apple scab,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),2,2.11
+Apple___Apple_scab,Apple - Apple scab,Potato___Early_blight,Potato - Early blight,2,2.11
+Tomato___Leaf_Mold,Tomato - Leaf mold,Apple___healthy,Apple - Healthy,2,1.39
+Tomato___Leaf_Mold,Tomato - Leaf mold,Tomato___Late_blight,Tomato - Late blight,2,1.39
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Potato___Late_blight,Potato - Late blight,2,1.33
+Potato___Early_blight,Potato - Early blight,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,2,1.32
+Tomato___Early_blight,Tomato - Early blight,Tomato___Bacterial_spot,Tomato - Bacterial spot,2,1.32
+Tomato___Early_blight,Tomato - Early blight,Tomato___Tomato_mosaic_virus,Tomato - Tomato mosaic virus,2,1.32
+Cherry_(including_sour)___Powdery_mildew,Cherry - Powdery mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,2,1.27
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape - Leaf blight (Isariopsis leaf spot),Strawberry___Leaf_scorch,Strawberry - Leaf scorch,2,1.22
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape - Leaf blight (Isariopsis leaf spot),Tomato___Late_blight,Tomato - Late blight,2,1.22
+Strawberry___Leaf_scorch,Strawberry - Leaf scorch,Squash___Powdery_mildew,Squash - Powdery mildew,2,1.2
+Grape___Black_rot,Grape - Black rot,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,2,1.14
+Tomato___Target_Spot,Tomato - Target spot,Potato___Late_blight,Potato - Late blight,2,0.95
+"Pepper,_bell___healthy",Bell pepper - Healthy,Cherry_(including_sour)___healthy,Cherry - Healthy,2,0.9
+"Pepper,_bell___healthy",Bell pepper - Healthy,Peach___healthy,Peach - Healthy,2,0.9
+"Pepper,_bell___healthy",Bell pepper - Healthy,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,2,0.9
+Apple___healthy,Apple - Healthy,Blueberry___healthy,Blueberry - Healthy,2,0.81
+Apple___healthy,Apple - Healthy,Peach___healthy,Peach - Healthy,2,0.81
+Apple___healthy,Apple - Healthy,Tomato___Leaf_Mold,Tomato - Leaf mold,2,0.81
+Apple___healthy,Apple - Healthy,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),2,0.81
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,2,0.79
+Squash___Powdery_mildew,Squash - Powdery mildew,Apple___Apple_scab,Apple - Apple scab,2,0.73
+Tomato___Late_blight,Tomato - Late blight,Corn_(maize)___Common_rust_,Corn (maize) - Common rust,2,0.7
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),2,0.62
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Tomato___Target_Spot,Tomato - Target spot,2,0.62
+Peach___Bacterial_spot,Peach - Bacterial spot,"Pepper,_bell___healthy",Bell pepper - Healthy,2,0.58
+Soybean___healthy,Soybean - Healthy,Potato___healthy,Potato - Healthy,2,0.26
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,2,0.25
+Apple___Cedar_apple_rust,Apple - Cedar apple rust,Grape___Black_rot,Grape - Black rot,1,2.33
+Raspberry___healthy,Raspberry - Healthy,"Pepper,_bell___healthy",Bell pepper - Healthy,1,1.82
+Raspberry___healthy,Raspberry - Healthy,Soybean___healthy,Soybean - Healthy,1,1.82
+Raspberry___healthy,Raspberry - Healthy,Tomato___Target_Spot,Tomato - Target spot,1,1.82
+Raspberry___healthy,Raspberry - Healthy,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,1,1.82
+Tomato___Tomato_mosaic_virus,Tomato - Tomato mosaic virus,Tomato___Target_Spot,Tomato - Target spot,1,1.79
+Strawberry___healthy,Strawberry - Healthy,Potato___Early_blight,Potato - Early blight,1,1.47
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize) - Cercospora / gray leaf spot,Tomato___Early_blight,Tomato - Early blight,1,1.3
+Apple___Black_rot,Apple - Black rot,Cherry_(including_sour)___healthy,Cherry - Healthy,1,1.08
+Apple___Black_rot,Apple - Black rot,Tomato___Late_blight,Tomato - Late blight,1,1.08
+Apple___Black_rot,Apple - Black rot,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,1,1.08
+Apple___Apple_scab,Apple - Apple scab,Potato___Late_blight,Potato - Late blight,1,1.05
+Apple___Apple_scab,Apple - Apple scab,Squash___Powdery_mildew,Squash - Powdery mildew,1,1.05
+Apple___Apple_scab,Apple - Apple scab,Strawberry___healthy,Strawberry - Healthy,1,1.05
+Cherry_(including_sour)___healthy,Cherry - Healthy,"Pepper,_bell___healthy",Bell pepper - Healthy,1,0.78
+Cherry_(including_sour)___healthy,Cherry - Healthy,Potato___healthy,Potato - Healthy,1,0.78
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Apple___Apple_scab,Apple - Apple scab,1,0.67
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),1,0.67
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Peach___Bacterial_spot,Peach - Bacterial spot,1,0.67
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Tomato___Late_blight,Tomato - Late blight,1,0.67
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),1,0.67
+"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,Tomato___Target_Spot,Tomato - Target spot,1,0.67
+Potato___Early_blight,Potato - Early blight,Peach___Bacterial_spot,Peach - Bacterial spot,1,0.66
+Potato___Early_blight,Potato - Early blight,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,1,0.66
+Potato___Late_blight,Potato - Late blight,Apple___Apple_scab,Apple - Apple scab,1,0.66
+Potato___Late_blight,Potato - Late blight,Apple___Cedar_apple_rust,Apple - Cedar apple rust,1,0.66
+Potato___Late_blight,Potato - Late blight,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,1,0.66
+Potato___Late_blight,Potato - Late blight,Tomato___Early_blight,Tomato - Early blight,1,0.66
+Potato___Late_blight,Potato - Late blight,Tomato___Late_blight,Tomato - Late blight,1,0.66
+Potato___Late_blight,Potato - Late blight,Tomato___Target_Spot,Tomato - Target spot,1,0.66
+Tomato___Early_blight,Tomato - Early blight,Apple___Apple_scab,Apple - Apple scab,1,0.66
+Tomato___Early_blight,Tomato - Early blight,Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,1,0.66
+Tomato___Early_blight,Tomato - Early blight,Grape___Black_rot,Grape - Black rot,1,0.66
+Cherry_(including_sour)___Powdery_mildew,Cherry - Powdery mildew,Grape___Black_rot,Grape - Black rot,1,0.63
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape - Leaf blight (Isariopsis leaf spot),"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,1,0.61
+Strawberry___Leaf_scorch,Strawberry - Leaf scorch,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize) - Cercospora / gray leaf spot,1,0.6
+Strawberry___Leaf_scorch,Strawberry - Leaf scorch,Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,1,0.6
+Grape___Black_rot,Grape - Black rot,Potato___Late_blight,Potato - Late blight,1,0.57
+Corn_(maize)___Common_rust_,Corn (maize) - Common rust,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize) - Cercospora / gray leaf spot,1,0.56
+Corn_(maize)___Common_rust_,Corn (maize) - Common rust,Tomato___Late_blight,Tomato - Late blight,1,0.56
+Grape___Esca_(Black_Measles),Grape - Esca (black measles),Peach___Bacterial_spot,Peach - Bacterial spot,1,0.48
+Tomato___Target_Spot,Tomato - Target spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,1,0.47
+Tomato___Target_Spot,Tomato - Target spot,Tomato___Tomato_mosaic_virus,Tomato - Tomato mosaic virus,1,0.47
+Tomato___Target_Spot,Tomato - Target spot,Tomato___healthy,Tomato - Healthy,1,0.47
+"Pepper,_bell___healthy",Bell pepper - Healthy,Apple___Black_rot,Apple - Black rot,1,0.45
+"Pepper,_bell___healthy",Bell pepper - Healthy,Apple___healthy,Apple - Healthy,1,0.45
+"Pepper,_bell___healthy",Bell pepper - Healthy,Blueberry___healthy,Blueberry - Healthy,1,0.45
+"Pepper,_bell___healthy",Bell pepper - Healthy,Raspberry___healthy,Raspberry - Healthy,1,0.45
+"Pepper,_bell___healthy",Bell pepper - Healthy,Tomato___Early_blight,Tomato - Early blight,1,0.45
+Tomato___healthy,Tomato - Healthy,Apple___healthy,Apple - Healthy,1,0.42
+Apple___healthy,Apple - Healthy,"Pepper,_bell___healthy",Bell pepper - Healthy,1,0.4
+Apple___healthy,Apple - Healthy,Tomato___Bacterial_spot,Tomato - Bacterial spot,1,0.4
+Apple___healthy,Apple - Healthy,Tomato___Early_blight,Tomato - Early blight,1,0.4
+Apple___healthy,Apple - Healthy,Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,1,0.4
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),1,0.4
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),"Pepper,_bell___healthy",Bell pepper - Healthy,1,0.4
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Potato___Late_blight,Potato - Late blight,1,0.4
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Potato___healthy,Potato - Healthy,1,0.4
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),Tomato___Tomato_mosaic_virus,Tomato - Tomato mosaic virus,1,0.4
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Apple___Black_rot,Apple - Black rot,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,"Pepper,_bell___Bacterial_spot",Bell pepper - Bacterial spot,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Potato___Late_blight,Potato - Late blight,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Soybean___healthy,Soybean - Healthy,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Strawberry___Leaf_scorch,Strawberry - Leaf scorch,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Tomato___Early_blight,Tomato - Early blight,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Tomato___Target_Spot,Tomato - Target spot,1,0.38
+Tomato___Septoria_leaf_spot,Tomato - Septoria leaf spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,1,0.38
+Squash___Powdery_mildew,Squash - Powdery mildew,Apple___healthy,Apple - Healthy,1,0.36
+Squash___Powdery_mildew,Squash - Powdery mildew,Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,1,0.36
+Squash___Powdery_mildew,Squash - Powdery mildew,Potato___Late_blight,Potato - Late blight,1,0.36
+Squash___Powdery_mildew,Squash - Powdery mildew,Strawberry___healthy,Strawberry - Healthy,1,0.36
+Squash___Powdery_mildew,Squash - Powdery mildew,Tomato___Late_blight,Tomato - Late blight,1,0.36
+Tomato___Late_blight,Tomato - Late blight,Corn_(maize)___healthy,Corn (maize) - Healthy,1,0.35
+Tomato___Late_blight,Tomato - Late blight,Peach___healthy,Peach - Healthy,1,0.35
+Tomato___Late_blight,Tomato - Late blight,Potato___Early_blight,Potato - Early blight,1,0.35
+Tomato___Late_blight,Tomato - Late blight,Squash___Powdery_mildew,Squash - Powdery mildew,1,0.35
+Tomato___Late_blight,Tomato - Late blight,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,1,0.35
+Tomato___Bacterial_spot,Tomato - Bacterial spot,"Pepper,_bell___healthy",Bell pepper - Healthy,1,0.31
+Tomato___Bacterial_spot,Tomato - Bacterial spot,Soybean___healthy,Soybean - Healthy,1,0.31
+Peach___Bacterial_spot,Peach - Bacterial spot,Apple___Apple_scab,Apple - Apple scab,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Apple___Black_rot,Apple - Black rot,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Apple___Cedar_apple_rust,Apple - Cedar apple rust,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Apple___healthy,Apple - Healthy,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Corn_(maize)___Northern_Leaf_Blight,Corn (maize) - Northern leaf blight,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Grape___Esca_(Black_Measles),Grape - Esca (black measles),1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Tomato___Early_blight,Tomato - Early blight,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Tomato___Late_blight,Tomato - Late blight,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Tomato___Leaf_Mold,Tomato - Leaf mold,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Tomato___Target_Spot,Tomato - Target spot,1,0.29
+Peach___Bacterial_spot,Peach - Bacterial spot,Tomato___Tomato_mosaic_virus,Tomato - Tomato mosaic virus,1,0.29
+Soybean___healthy,Soybean - Healthy,Apple___healthy,Apple - Healthy,1,0.13
+Soybean___healthy,Soybean - Healthy,Blueberry___healthy,Blueberry - Healthy,1,0.13
+Soybean___healthy,Soybean - Healthy,Grape___healthy,Grape - Healthy,1,0.13
+Soybean___healthy,Soybean - Healthy,Strawberry___healthy,Strawberry - Healthy,1,0.13
+Soybean___healthy,Soybean - Healthy,Tomato___Spider_mites Two-spotted_spider_mite,Tomato - Spider mites (two-spotted),1,0.13
+Soybean___healthy,Soybean - Healthy,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,1,0.13
+Soybean___healthy,Soybean - Healthy,Tomato___healthy,Tomato - Healthy,1,0.13
+Orange___Haunglongbing_(Citrus_greening),Orange - Huanglongbing (citrus greening),Tomato___Bacterial_spot,Tomato - Bacterial spot,1,0.12
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato - Yellow leaf curl virus,Tomato___Leaf_Mold,Tomato - Leaf mold,1,0.12

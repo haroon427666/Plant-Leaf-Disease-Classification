@@ -1,0 +1,51 @@
+Model: PlantCNN_Improved
+Total parameters: 1,251,462
+Trainable parameters: 1,249,030
+Non-trainable parameters: 2,432
+
+ #                 Layer                   Type   Output shape  Parameters Trainable
+ 1            leaf_image             InputLayer  128 × 128 × 3           0        No
+ 2               rescale              Rescaling  128 × 128 × 3           0        No
+ 3              aug_flip             RandomFlip  128 × 128 × 3           0        No
+ 4          aug_rotation         RandomRotation  128 × 128 × 3           0        No
+ 5       aug_translation      RandomTranslation  128 × 128 × 3           0        No
+ 6              aug_zoom             RandomZoom  128 × 128 × 3           0        No
+ 7          aug_contrast         RandomContrast  128 × 128 × 3           0        No
+ 8 imp_stage1_conv1_conv                 Conv2D 128 × 128 × 32         864       Yes
+ 9   imp_stage1_conv1_bn     BatchNormalization 128 × 128 × 32         128       Yes
+10 imp_stage1_conv1_relu                   ReLU 128 × 128 × 32           0        No
+11 imp_stage1_conv2_conv                 Conv2D 128 × 128 × 32        9216       Yes
+12   imp_stage1_conv2_bn     BatchNormalization 128 × 128 × 32         128       Yes
+13 imp_stage1_conv2_relu                   ReLU 128 × 128 × 32           0        No
+14       imp_stage1_pool           MaxPooling2D   64 × 64 × 32           0        No
+15       imp_stage1_drop                Dropout   64 × 64 × 32           0        No
+16 imp_stage2_conv1_conv                 Conv2D   64 × 64 × 64       18432       Yes
+17   imp_stage2_conv1_bn     BatchNormalization   64 × 64 × 64         256       Yes
+18 imp_stage2_conv1_relu                   ReLU   64 × 64 × 64           0        No
+19 imp_stage2_conv2_conv                 Conv2D   64 × 64 × 64       36864       Yes
+20   imp_stage2_conv2_bn     BatchNormalization   64 × 64 × 64         256       Yes
+21 imp_stage2_conv2_relu                   ReLU   64 × 64 × 64           0        No
+22       imp_stage2_pool           MaxPooling2D   32 × 32 × 64           0        No
+23       imp_stage2_drop                Dropout   32 × 32 × 64           0        No
+24 imp_stage3_conv1_conv                 Conv2D  32 × 32 × 128       73728       Yes
+25   imp_stage3_conv1_bn     BatchNormalization  32 × 32 × 128         512       Yes
+26 imp_stage3_conv1_relu                   ReLU  32 × 32 × 128           0        No
+27 imp_stage3_conv2_conv                 Conv2D  32 × 32 × 128      147456       Yes
+28   imp_stage3_conv2_bn     BatchNormalization  32 × 32 × 128         512       Yes
+29 imp_stage3_conv2_relu                   ReLU  32 × 32 × 128           0        No
+30       imp_stage3_pool           MaxPooling2D  16 × 16 × 128           0        No
+31       imp_stage3_drop                Dropout  16 × 16 × 128           0        No
+32 imp_stage4_conv1_conv                 Conv2D  16 × 16 × 256      294912       Yes
+33   imp_stage4_conv1_bn     BatchNormalization  16 × 16 × 256        1024       Yes
+34 imp_stage4_conv1_relu                   ReLU  16 × 16 × 256           0        No
+35 imp_stage4_conv2_conv                 Conv2D  16 × 16 × 256      589824       Yes
+36   imp_stage4_conv2_bn     BatchNormalization  16 × 16 × 256        1024       Yes
+37 imp_stage4_conv2_relu                   ReLU  16 × 16 × 256           0        No
+38       imp_stage4_pool           MaxPooling2D    8 × 8 × 256           0        No
+39       imp_stage4_drop                Dropout    8 × 8 × 256           0        No
+40               imp_gap GlobalAveragePooling2D            256           0        No
+41               imp_fc1                  Dense            256       65536       Yes
+42            imp_fc1_bn     BatchNormalization            256        1024       Yes
+43          imp_fc1_relu                   ReLU            256           0        No
+44          imp_fc1_drop                Dropout            256           0        No
+45           predictions                  Dense             38        9766       Yes

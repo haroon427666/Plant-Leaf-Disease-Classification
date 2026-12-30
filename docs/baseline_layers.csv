@@ -1,0 +1,14 @@
+#,Layer,Type,Output shape,Parameters,Trainable
+1,leaf_image,InputLayer,128 × 128 × 3,0,No
+2,rescale,Rescaling,128 × 128 × 3,0,No
+3,base_stage1_conv,Conv2D,128 × 128 × 32,896,Yes
+4,base_stage1_pool,MaxPooling2D,64 × 64 × 32,0,No
+5,base_stage2_conv,Conv2D,64 × 64 × 64,18496,Yes
+6,base_stage2_pool,MaxPooling2D,32 × 32 × 64,0,No
+7,base_stage3_conv,Conv2D,32 × 32 × 128,73856,Yes
+8,base_stage3_pool,MaxPooling2D,16 × 16 × 128,0,No
+9,base_stage4_conv,Conv2D,16 × 16 × 128,147584,Yes
+10,base_stage4_pool,MaxPooling2D,8 × 8 × 128,0,No
+11,base_flatten,Flatten,8192,0,No
+12,base_fc1,Dense,256,2097408,Yes
+13,predictions,Dense,38,9766,Yes

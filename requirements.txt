@@ -1,0 +1,16 @@
+# CSC-342(L) Final Project - Plant Leaf Disease Classification
+# Student: Haroon Ajmal Khan Afridi (Registration No. 15181)
+#
+# Runtime requirements for the Streamlit application and training scripts.
+# TensorFlow CPU wheel is used on Streamlit Community Cloud; training was
+# performed on an NVIDIA RTX A1000 GPU with TensorFlow 2.18 (CUDA 12).
+
+tensorflow-cpu==2.18.0
+keras==3.6.0
+numpy==2.0.2
+streamlit==1.68.0
+pandas==2.2.3
+scikit-learn==1.6.0
+matplotlib==3.9.2
+seaborn==0.13.2
+Pillow==10.4.0

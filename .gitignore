@@ -1,0 +1,25 @@
+# Raw PlantVillage dataset is not committed (811 MB); download script is provided.
+dataset/raw/
+dataset/PlantVillage-Dataset-master/
+dataset/metadata/color_train.txt
+dataset/metadata/color_test.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / Streamlit local
+.streamlit/secrets.toml
+*.log
+_ipynb_checkpoints/
+.pytest_cache/

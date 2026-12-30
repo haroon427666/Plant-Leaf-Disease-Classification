@@ -1,0 +1,59 @@
+{
+  "config_key": "improved",
+  "name": "Config B - Improved CNN",
+  "short_name": "Improved CNN",
+  "description": "Four VGG-style blocks (Conv-BN-ReLU x2 + MaxPool + Dropout), on-the-fly augmentation, GlobalAveragePooling, Dense+BN+Dropout head, ReduceLROnPlateau and EarlyStopping.",
+  "epochs_requested": 15,
+  "epochs_run": 15,
+  "early_stopped": false,
+  "best_epoch": 15,
+  "best_val_accuracy": 0.95305,
+  "best_val_loss": 0.144092,
+  "final_train_accuracy": 0.982849,
+  "final_val_accuracy": 0.95305,
+  "final_train_loss": 0.05296,
+  "final_val_loss": 0.144092,
+  "training_time_sec": 2037.49,
+  "training_time_min": 33.96,
+  "data_pipeline_build_sec": 2.49,
+  "epoch_time_mean_sec": 135.8,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "SparseCategoricalCrossentropy",
+  "augmentation": true,
+  "batch_normalization": true,
+  "early_stopping": true,
+  "reduce_lr_on_plateau": true,
+  "dropout": true,
+  "input_shape": [
+    128,
+    128,
+    3
+  ],
+  "num_classes": 38,
+  "train_images": 37956,
+  "val_images": 8179,
+  "parameters": {
+    "total_params": 1251462,
+    "trainable_params": 1249030,
+    "non_trainable_params": 2432,
+    "approx_size_mb_float32": 4.77
+  },
+  "model_file": "improved_cnn.keras",
+  "model_size_mb": 4.92,
+  "runtime": {
+    "tensorflow": "2.18.0",
+    "keras": "3.6.0",
+    "devices": [
+      "CPU",
+      "GPU"
+    ],
+    "training_device": "GPU (/device:GPU:0)",
+    "gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "mixed_precision": "mixed_float16"
+  },
+  "seed": 42
+}

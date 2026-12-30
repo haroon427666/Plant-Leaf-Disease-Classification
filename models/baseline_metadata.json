@@ -1,0 +1,59 @@
+{
+  "config_key": "baseline",
+  "name": "Config A - Baseline CNN",
+  "short_name": "Baseline CNN",
+  "description": "Four plain Conv2D + MaxPooling blocks followed by Flatten and a Dense layer. No data augmentation, no Batch Normalization and no Dropout.",
+  "epochs_requested": 15,
+  "epochs_run": 15,
+  "early_stopped": false,
+  "best_epoch": 14,
+  "best_val_accuracy": 0.931532,
+  "best_val_loss": 0.337898,
+  "final_train_accuracy": 0.988935,
+  "final_val_accuracy": 0.925541,
+  "final_train_loss": 0.035752,
+  "final_val_loss": 0.375332,
+  "training_time_sec": 177.85,
+  "training_time_min": 2.96,
+  "data_pipeline_build_sec": 1.19,
+  "epoch_time_mean_sec": 11.85,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "SparseCategoricalCrossentropy",
+  "augmentation": false,
+  "batch_normalization": false,
+  "early_stopping": false,
+  "reduce_lr_on_plateau": false,
+  "dropout": false,
+  "input_shape": [
+    128,
+    128,
+    3
+  ],
+  "num_classes": 38,
+  "train_images": 37956,
+  "val_images": 8179,
+  "parameters": {
+    "total_params": 2348006,
+    "trainable_params": 2348006,
+    "non_trainable_params": 0,
+    "approx_size_mb_float32": 8.96
+  },
+  "model_file": "baseline_cnn.keras",
+  "model_size_mb": 9.0,
+  "runtime": {
+    "tensorflow": "2.18.0",
+    "keras": "3.6.0",
+    "devices": [
+      "CPU",
+      "GPU"
+    ],
+    "training_device": "GPU (/device:GPU:0)",
+    "gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "mixed_precision": "mixed_float16"
+  },
+  "seed": 42
+}
